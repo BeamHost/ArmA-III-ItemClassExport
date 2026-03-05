@@ -1,3 +1,32 @@
+/*
+    Arma 3 Classname Exporter
+    -------------------------
+
+    Exports all usable classnames from loaded mods including:
+
+    - Weapons
+    - Uniforms
+    - Vests
+    - Headgear
+    - Backpacks
+    - Attachments
+    - NVGs
+    - Binoculars
+    - Misc items
+
+    Output is copied to clipboard for easy paste into text editors.
+
+    Usage (Debug Console):
+
+    [] execVM "scripts/exportClassnames.sqf";
+
+    Compatible with:
+    - Vanilla
+    - Modded servers
+    - Exile / Epoch / custom missions
+*/
+
+
 private _nl = toString [13,10];
 
 private _add = {
