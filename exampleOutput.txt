@@ -1,0 +1,9 @@
+===== WEAPONS =====
+arifle_MX_F
+arifle_AK12_F
+
+===== UNIFORMS =====
+U_B_CombatUniform_mcam
+
+===== HEADGEAR =====
+H_HelmetB
